@@ -3,7 +3,7 @@ const axios = require('axios');
 const cors = require('cors');
 
 const app = express();
-const PORT = 3000;
+const PORT = 443;
 
 // Włączamy CORS, żeby Twoja strona mogła bez problemu pobierać dane z tego API
 app.use(cors());
